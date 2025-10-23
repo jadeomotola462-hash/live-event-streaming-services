@@ -1,1 +1,3 @@
 # Live Event Streaming Services
+
+A Clarity smart contract for managing live broadcast coordination and viewer analytics. This system handles event creation with encoding configuration, multi-camera feed management, broadcast state control, and real-time viewer tracking. Broadcasters can register events, add multiple camera feeds with URLs, start/stop streams, and update viewer metrics on-chain. The contract leverages Clarity maps for efficient event and camera feed storage, with principal-based authorization ensuring only broadcasters can control their events. Useful for streaming platforms needing transparent broadcast lifecycle management and verifiable analytics.
